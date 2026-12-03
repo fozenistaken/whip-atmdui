@@ -1,20 +1,40 @@
-# atmdui for WHIP
+<p align="center">
+  <a href="https://purefx.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/purefx-whip-dark.svg">
+      <img alt="PureFX, works with WHIP" src="docs/brand/purefx-whip-light.svg" width="420">
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">atmdui for WHIP</h3>
+<p align="center"><b>A realistic ATM: the bank screen on the machine itself, and a real keypad.</b></p>
+
+<p align="center">
+  <a href="https://github.com/fozenistaken/whip-atmdui/releases/latest"><img alt="Download" src="https://img.shields.io/badge/Download-latest-ff7aa8?style=for-the-badge&labelColor=0a0a0b"></a>
+  <a href="https://discord.purefx.dev"><img alt="Discord: help and updates" src="https://img.shields.io/badge/Discord-help-ff7aa8?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0b"></a>
+  <a href="https://purefx.dev"><img alt="More scripts: purefx.dev" src="https://img.shields.io/badge/More_scripts-purefx.dev-ff7aa8?style=for-the-badge&labelColor=0a0a0b"></a>
+</p>
+
+<p align="center"><sub>Free · CC BY-NC-SA 4.0 · Based on <a href="https://github.com/OsmFX-Mods/osm-atmdui">osm-atmdui</a> by <a href="https://osmfxmods.com">OsmFX Mods</a>, ported by PureFX<br>Not affiliated with <a href="https://whipfx.net">WHIP</a> or WHIPFX; not official.</sub></p>
 
 > Works on **FiveM Legacy** and **GTA V Enhanced**.
 
-A realistic ATM for the [WHIP](https://whipfx.net) FiveM framework. The banking screen is drawn on the ATM's own
+The banking screen is drawn on the ATM's own
 screen in the world (a DUI), and the camera moves to the keypad: you press the real buttons on the machine.
 
 ![atmdui in game: inserting a card, typing the PIN and taking cash](docs/atmdui.gif)
 
-This is a port of **[osm-atmdui](https://github.com/OsmFX-Mods/osm-atmdui)** by [osmfxmods.com](https://osmfxmods.com)
-to WHIP. All credit for the original design, the screen and the camera work goes to OsmFX Mods. The original's own
+All credit for the original design, the screen and the camera work goes to OsmFX Mods. The original's own
 readme is kept as [ORIGINAL_README.md](ORIGINAL_README.md).
 
 ## Licence
 
 [CC BY-NC-SA 4.0](LICENSE.md), the same as the original: keep the credit, share changes under the same licence, and
 do not sell it.
+
+> [!NOTE]
+> Checked with WHIP's scanner against whip_core 1.6.1. Version 1.1.1 has not been tried in game yet.
 
 ## What it does on WHIP
 
@@ -87,3 +107,10 @@ most twice a day and sends nothing about your server but its address.
 | config.lua only | Also a `/whip` → Settings → ATM page |
 | `bank_card` / `atm_receipt` in the framework's item list | `atmdui_card` / `atmdui_receipt` registered by the resource |
 | An anti-cheat agent line in the manifest | Removed |
+
+---
+
+<p align="center">
+  <sub>Free, by <a href="https://purefx.dev">PureFX</a>. Made by fozen. More scripts at <a href="https://purefx.dev">purefx.dev</a> · help at <a href="https://discord.purefx.dev">discord.purefx.dev</a></sub><br>
+  <sub>PureFX is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA V are their trademarks.</sub>
+</p>
